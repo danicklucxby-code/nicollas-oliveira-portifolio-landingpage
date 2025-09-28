@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nicollas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="particulas"> </div>
+    <nav >
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menu-link">inicio</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menu-link">sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menu-link">projetos</a>
+            </li>
+            <li>
+                <a href="#contato" class="menu-link">contato</a>
+            </li>
+        </ul>
+    </nav>
+
+    <main id="#inicio" class="cabecalho">
+        
+            <img class="foto-perfil" src="img/perfil.png" alt="Foto-de-Perfil" id="foto-perfil">
+            <h1>
+                Nicollas silva
+            </h1>
+            <p class="cabecalho-subtitulo">
+                Programador Web
+            </p>
+        
+    </main>
+
+    <section id="sobre" class="sobre">
+        <h2 class="sobre-titulo">
+            Sobre mim
+        </h2>
+        <div class="sobre-caixa">
+            <p class="sobre-paragrafo">
+               Olá, meu nome é Nicollas Oliveira e sou um desenvolvedor em início de carreira, movido pela curiosidade e pela vontade de transformar ideias em soluções digitais.
+
+Tenho conhecimentos em HTML, CSS, Java, JavaScript e C++, que me permitem explorar desde o desenvolvimento web até a programação de sistemas. Estou sempre buscando aprender novas tecnologias e aprimorar minhas habilidades para entregar projetos cada vez mais completos e criativos.
+
+Este portfólio é o reflexo da minha jornada: um espaço onde compartilho minha evolução, meus estudos e os projetos que desenvolvo. 🚀
+            </p>
+        </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetos-titulo">Meus Projetos</h2>
+        <div class="projetos-caixa">
+            <div class="projetos-card">
+                <img src="img/projeto1.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Keet Cafe Website Design</h3>
+                    <p class="paragrafo-projetos">Este é um design de site conceitual para um café moderno, com estilo minimalista e interface escura. O objetivo é transmitir sofisticação e destacar informações de contato, produtos e experiência visual de forma elegante.</p>
+                </div>
+            </div>
+            <div class="projetos-card">
+                <img src="img/projeto2.png" alt="" class="projetos-imagem">
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Design Netflix</h3>
+                    <p class="paragrafo-projetos">Este é um site inspirado na interface da Netflix, recriado como projeto de design. A ideia é reproduzir a experiência de navegação da plataforma de streaming com uma proposta visual moderna e funcional. </p>
+                </div>   
+            </div>
+            <div class="projetos-card">
+                <img src="img/projeto3.png" alt="" class="projetos-imagem">
+                
+                <div class="caixa-textos-projetos">
+                    <h3 class="info-projetos">Symply Organic Milk</h3>
+                    <p class="paragrafo-projetos">Este é um site de loja online dedicada a produtos orgânicos, com foco em leite fresco e natural. Aqui você encontra qualidade, saúde e sabor direto para sua mesa. </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contato" id="contato">
+        <h2 class="contatos-titulo"Contato>Entre em Contato</h2>
+        <form class="formulario-contato" id-fomrulario onsubmit="enviarwhats(event)">
+          <div class="grupo-form">
+              <input type="text" placeholder="Nome" class="campo-form" id="Nome">
+          </div>
+          <div class="grupo-form" class="text-form">
+            <textarea class="campo-form" name="" id="Mensagem" rows="6" placeholder="Digite sua Mensagem" ></textarea>
+          </div>
+        <button type="submit" class="btn-form">enviar Mensagem</button>
+        </form>
+    </section>
+
+    <script>
+
+        function enviarwhats(event){
+            event.preventDefault()
+             const Nome = document.getElementById('Nome').value;
+        const Mensagem = document.getElementById('Mensagem').value;
+        const telefone = '5511945270706'
+        
+        const texto = `olá, me chamo ${Nome}, ${Mensagem}`
+        const msgFormatada = encodeURIComponent(texto)
+
+        const url = `https://wa.me/5511945270706?text=${msgFormatada}`
+
+        window.open(url, '_blank')
+        }
+       
+    </script>
+
+</body>
+</html>
